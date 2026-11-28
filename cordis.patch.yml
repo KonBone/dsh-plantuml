@@ -1,0 +1,6 @@
+# @konbone/dsh-plantuml: inert Host row. The diagram renderer is the browser
+# half, discovered from the package.json dsh.client declaration and shipped
+# through exports["./client"].
+- insert:
+    - id: plantuml
+      name: '@konbone/dsh-plantuml'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PlantUML 图表",
+    "description": "在聊天中把 PlantUML 代码块渲染为 SVG 图表，完全在浏览器本地完成。"
+  }
+}
