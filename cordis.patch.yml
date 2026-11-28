@@ -1,0 +1,6 @@
+# @konbone/dsh-plantuml: add the client-side renderer as a top-level entry.
+# The host half (lib/index.js) is a no-op; the browser half ships through
+# exports["./client"], discovered from the package.json dsh.client declaration.
+- insert:
+    - id: plantuml-renderer
+      name: '@konbone/dsh-plantuml'
